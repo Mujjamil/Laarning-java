@@ -33,3 +33,5 @@ public class ArmstronNumber {
         return sum == n;
     }
 }
+
+//“I count the digits first. Then I take each digit using modulo 10, raise it to the digit count, and add it to a running sum. I use integer division to remove each digit. Finally, I compare the sum with the original number. With repeated multiplication, the time is O(d squared), and the auxiliary space is O(1).”
