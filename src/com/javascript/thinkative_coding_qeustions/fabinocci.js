@@ -11,4 +11,4 @@ function fabinocci(n){
 }
 fabinocci(7)
 
-// i have used a b and next for fibonacci series
+//i have used a b and next for fibonacci series
