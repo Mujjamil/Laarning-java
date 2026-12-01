@@ -24,3 +24,6 @@ public class FindDuplicates {
         return duplicates;
     }
 }
+//“I count each character using a LinkedHashMap so I can preserve first-appearance order.
+// Then I iterate through the map and add each character whose count is greater than one.
+// The expected time is O(n), and the map uses O(k) extra space, where k is the number of distinct characters.”
